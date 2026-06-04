@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .table{
+            border: 2px solid black;
+        }
+          .hidden-row{
+            visibility: hidden;
+        }
+         .collapse{
+            visibility: collapse;
+        } 
+        .grid{
+            margin-top: 50px;
+            display: grid;
+            grid-template-columns: repeat(5,2fr) ;
+        } 
+        .box{
+            border: 1px solid black;
+             padding: 10px; 
+        }
+        .flex{
+            margin-top: 40px;
+             display: flex; 
+              gap: 30px; 
+        } 
+        .box{
+            border: 1px solid black;
+             padding: 10px; 
+        }
+        .boxes{
+            margin-top: 40px;
+             display: block; 
+             border: 1px solid black;
+             padding: 10px;  
+        }
+        .span{
+            
+            display: inline;
+            border: 1px solid black;
+            
+        }
+        .inline{
+            
+            display: inline;
+            width: 80px;
+            height: 80px;
+            border: 1px solid black;
+        }
+        .hide{
+            display: none;
+        }
+        .item{
+            display: list-item;
+            margin-left: 30px;
+        }
+
+ 
+
+    </style>
+</head>
+<body>
+    <table class="table">
+        <tr>
+            <th>name</th>
+            <th>roll no</th>
+            <th>html</th>
+            <th>css</th>
+        </tr>
+        <tr>
+            <th>valli</th>
+            <th>12</th>
+            <th>70</th>
+            <th>80</th>
+        </tr>
+        <tr class="hidden-row">
+            <th>sri</th>
+            <th>11</th>
+            <th>75</th>
+            <th>77</th>
+        </tr>
+        <tr>
+            <th>usha</th>
+            <th>9</th>
+            <th>99</th>
+            <th>95</th>
+        </tr>
+        <tr class="collapse">
+            <th>manju</th>
+            <th>6</th>
+            <th>95</th>
+            <th>87</th>
+        </tr>
+    </table>
+    <div class="grid">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <div class="flex">
+        <div class="box">1</div>
+         <div class="box">2</div>
+          <div class="box">3</div>
+    </div>
+            <!-- display block -->
+          <div class="boxes">1</div>
+          <div class="boxes">2</div>
+          <div class="boxes">3</div>
+          
+          <!-- display inline -->
+           <div div class="span">html</div>
+           <div div class="span">css</div>
+           <div div class="span">java</div><br>
+
+             <!-- display inline block -->
+           <div class="inline">1</div>
+           <div class="inline">2</div>
+           <div class="inline">3</div>
+
+           <!-- display none -->
+            <div>html</div>
+            <div class="hide">css</div>
+            <div>java</div>
+
+            <!-- display list-item -->
+            <div class="item">html</div>
+            <div class="item">css</div>
+            <div class="item">java</div>
+             
+           
+
+    
+</body>
+</html>
